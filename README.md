@@ -1,6 +1,6 @@
 ### Hi!
 
-I'm a Software Engineer at NCR Atleos, interested in all things Linux, Server Management, Virtualisation, scripting and graphics programming. I like experimenting with new tools and languages.
+I'm a Software Engineer at Spacelabs Healthcare, interested in all things Linux, Server Management, Virtualisation, scripting and graphics programming. I like experimenting with new tools and languages.
 
 ### Stats
 
@@ -31,7 +31,7 @@ I'm a Software Engineer at NCR Atleos, interested in all things Linux, Server Ma
 
 * **Main OS Distribution**: Fedora KDE
 
-* **Other OS Distributions I've used**: Manjaro, Ubuntu, Arch, Nobara, RHEL
+* **Other OS Distributions I've used**: Ubuntu, Nobara, Arch, Manjaro, RHEL
 
 ## Other Contacts and Social Media
 
